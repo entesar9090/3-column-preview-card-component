@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | 3-column preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;;
+
+    }
+    footer{
+      margin-top: 1rem;
+    }
+    :root{
+      --Gold: hsl(31, 77%, 52%) ;
+      --Cyan: hsl(184, 100%, 22%) ;
+      --Green : hsl(179, 100%, 13%);
+    }
+    body{
+       font-family: "Lexend Deca", sans-serif;
+      color: white;
+      max-width: 1200px;
+      margin: 200px;
+      
+      
+    }
+  
+  
+    .row{
+      display:grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      
+    
+      margin: 0 70px;
+    }
+    
+    .col{
+      padding: 6rem ;
+      padding-left: 30px;
+  
+      
+      padding-top: 30px;
+      text-align: left;
+    }
+  button{
+      margin-top: 80px;
+      padding: 10px 30px;
+      border-radius: 20px;
+      border:none;
+      
+    }
+    h1{
+      margin: 20px 0;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-style: bold;
+
+    }
+    p{
+      line-height: 1.5;
+      font-size: 15px;;
+      opacity: 0.5;
+    }
+    .bt1{
+      color:var(--Gold)
+    }
+    .bt2{
+      margin-top:103px;
+      color:var(--Cyan);
+    }
+    .bt3{
+      color: var(--Green);
+    }
+    
+    
+    .bt1:hover{
+      background-color: var(--Gold);
+      color:white;
+      cursor: progress;
+      border:1px solid white;
+    }
+    .bt2:hover{
+      background-color: var(--Cyan);
+      color:white;
+      cursor:progress;
+      border:1px solid white;
+    }
+    .bt3:hover{
+      background-color: var(--Green);
+      color:white;
+      cursor:progress;
+      border:1px solid white;
+
+    }
+    @media(max-width:700px){
+      .row{
+        
+        
+        display:contents;
+        margin: 0;
+        
+        padding: 0;;
+        
+      }
+      
+
+    }
+  
+    
+
+
+
+  </style>
+</head>
+<body>
+  <main id="3-column">
+  <div class="row">
+    <div class="col" style="background-color: var(--Gold);">
+      <img src="icon-sedans.svg" alt="">
+    <h1> Sedans</h1>
+    <p>
+  Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city 
+  or on your next road trip.
+    </p>
+    <button class="bt1" >learn more</button>
+</div>
+<div class="col" style="background-color: var(--Cyan);">
+<img src="icon-suvs.svg" alt="">
+  <h1>SUVs</h1>
+  <p>
+  Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation 
+  and off-road adventures.
+  </p>
+  <button class="bt2" >learn more</button>
+</div>
+<div class="col" style="background-color: var(--Green);">
+  <img src="icon-luxury.svg" alt="">
+  <h1>
+  Luxury
+  </h1>
+  <p>
+  Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury 
+  rental and arrive in style.
+  </p>
+  <button  class="bt3">learn more</button>
+</div>
+  </div>
+  </main>
+  <footer id="footer">
+
+  <div class="attribution"style="color:black">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  </footer>
+</body>
+</html>
